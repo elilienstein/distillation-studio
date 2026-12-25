@@ -1,0 +1,15 @@
+.node/
+.venv/
+.train-venv/
+node_modules/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+dist/
+build/
+*.egg-info/
+src/studio/static/
+.env
+*.db
+.DS_Store
